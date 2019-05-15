@@ -8,7 +8,7 @@
    </p>
   </description>
 
-  <!-- One maintainer tag required, multiple allowed, one person per tag --> 
+  <!-- One maintainer tag required, multiple allowed, one person per tag -->
   <!-- Example:  -->
   <maintainer email="sfoix@iri.upc.edu">Sergi Foix</maintainer>
   <maintainer email="labrobotica@iri.upc.edu">labrobotica</maintainer>
@@ -36,12 +36,15 @@
   <!-- ****************************************************************** -->
   <!--   <build_depend>message_generation</build_depend> -->
   <build_depend>xacro</build_depend>
+  <build_depend>hokuyo</build_depend>
+
 
   <!-- ****************************************************************** -->
   <!--                   Place run dependencies here                      -->
   <!-- ****************************************************************** -->
   <!--   <run_depend>message_runtime</run_depend> -->
   <run_depend>xacro</run_depend>
+  <run_depend>hokuyo</run_depend>
 
   <!-- Use test_depend for packages you need only for testing: -->
   <!--   <test_depend>gtest</test_depend> -->
