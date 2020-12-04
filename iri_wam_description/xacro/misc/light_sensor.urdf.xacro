@@ -5,7 +5,7 @@ xmlns:controller="http://playerstage.sourceforge.net/gazebo/xmlschema/#controlle
 xmlns:interface="http://playerstage.sourceforge.net/gazebo/xmlschema/#interface"
   xmlns:xacro="http://ros.org/wiki/xacro" >  
   
-    <property name="M_PI" value="3.1415926535897931" />
+    <xacro:property name="M_PI" value="3.1415926535897931" />
   
     <xacro:macro name="light_sensor" params="name prefix parent *origin ros_topic cam_info_topic update_rate res_x res_y image_format hfov">
 

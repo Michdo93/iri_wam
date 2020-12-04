@@ -10,7 +10,7 @@
   <property name="table_z" value="0.0" />
   <property name="table_top_thickness" value="0.05"/>
 
-  <property name="M_PI" value="3.1415926535897931" />
+  <xacro:property name="M_PI" value="3.1415926535897931" />
   
   <link name ="world" />
 
