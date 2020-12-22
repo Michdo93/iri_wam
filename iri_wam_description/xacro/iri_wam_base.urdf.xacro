@@ -3,7 +3,7 @@
 
   <xacro:property name="M_PI" value="3.1415926535897931" />
 
-  <xacro:property name="base_mass" value="20"/>
+  <xacro:property name="base_mass" value="20.0"/>
   <xacro:property name="base_cg_x" value="0.0"/>
   <xacro:property name="base_cg_y" value="0.0"/>
   <xacro:property name="base_cg_z" value="0.0"/>
@@ -21,17 +21,14 @@
         <visual>
             <origin xyz="0 0 0" rpy="0 0 0" />
             <geometry>
-                <mesh filename="package://iri_wam_description/mesh/wambase.stl" scale="1.0 1.0 1.0" />
+                <mesh filename="package://iri_wam_meshes/meshes/wambase.stl"/>
             </geometry>
-            <material name="Grey" >
-                <color rgba="0.75 0.75 0.75 1.0"/>
-            </material>
         </visual>
 
         <collision>
             <origin xyz="0.0 0.0 0.0" rpy="0 0 0"/>
             <geometry>
-                <mesh filename="package://iri_wam_description/mesh/wambase_collision.stl" scale="1.0 1.0 1.0" />
+                <mesh filename="package://iri_wam_description/mesh/wambase_collision.stl"/>
             </geometry>
             <contact_coefficients kd="1.0" kp="1000.0" mu="0"/>
         </collision>
@@ -47,7 +44,6 @@
 
     <gazebo reference="${prefix}_link_base">
         <selfCollide>true</selfCollide>
-        <material>Gazebo/Grey</material>
     </gazebo>
 
   </xacro:macro>

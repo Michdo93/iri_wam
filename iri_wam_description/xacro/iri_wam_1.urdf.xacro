@@ -15,13 +15,13 @@
         </inertial>
         <visual>
             <origin xyz="0.0 0.0 0.0" rpy="0 0 0" />
-            <geometry name="${prefix}_link_1_visual">
-                <mesh filename="package://iri_wam_description/mesh/wam1_simple.stl" scale="1.0 1.0 1.0" />
+            <geometry>
+                <mesh filename="package://iri_wam_meshes/meshes/wam1.stl"/>
             </geometry>
         </visual>
         <collision>
             <origin xyz="0.0 0.0 0.0" rpy="0 0 0"/>
-            <geometry name="${prefix}_link_1_collision">
+            <geometry>
                 <mesh filename="package://iri_wam_description/mesh/wam1_collision.stl" scale="1.0 1.0 1.0" />
             </geometry>
             <contact_coefficients kd="1.0" kp="1000.0" mu="0"/>

@@ -16,7 +16,7 @@
         <visual>
             <origin xyz="0.0 0.0 0.0" rpy="0 0 0" />
             <geometry name="${prefix}_link_4_visual">
-                <mesh filename="package://iri_wam_description/mesh/wam4.stl" scale="1.0 1.0 1.0" />
+                <mesh filename="package://iri_wam_meshes/meshes/wam4.stl" scale="1.0 1.0 1.0" />
             </geometry>
             <material name="Grey" >
                 <color rgba="0.75 0.75 0.75 1.0"/>

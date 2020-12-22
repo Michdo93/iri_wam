@@ -16,7 +16,7 @@
         <visual>
             <origin xyz="0.0 0.0 0.0" rpy="0 0 0" />
             <geometry name="${prefix}_link_3_visual">
-                <mesh filename="package://iri_wam_description/mesh/wam3.stl"/>
+                <mesh filename="package://iri_wam_meshes/meshes/wam3.stl"/>
             </geometry>
         </visual>
         <collision>
