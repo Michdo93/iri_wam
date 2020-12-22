@@ -3,7 +3,7 @@
   <!-- Load joint controller configurations from YAML file to parameter server -->
   <rosparam file="$(find iri_wam_gazebo)/config/iri_wam_control.yaml" command="load"/>
 
-  <arg name="node_start_delay" default="20.0" />
+  <arg name="node_start_delay" default="1.0" />
 
   <!-- load the controllers -->
   <node launch-prefix="bash -c 'sleep $(arg node_start_delay); $0 $@' " name="controller_spawner" pkg="controller_manager" type="spawner" respawn="false"

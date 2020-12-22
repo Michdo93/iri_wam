@@ -18,9 +18,6 @@
             <geometry name="${prefix}_link_5_visual">
                 <mesh filename="package://iri_wam_description/mesh/wam5.stl" scale="1.0 1.0 1.0" />
             </geometry>
-            <material name="Grey" >
-                <color rgba="0.75 0.75 0.75 1.0"/>
-            </material>
         </visual>
         <collision>
             <origin xyz="0.0 0.0 0.0" rpy="0 0 0"/>
@@ -33,7 +30,7 @@
     </link>
 
     <gazebo reference="${prefix}_link_5">
-        <material>Gazebo/Grey</material>
+        <material>Gazebo/Blue</material>
         <selfCollide>true</selfCollide>
     </gazebo>
 
