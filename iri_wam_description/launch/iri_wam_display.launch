@@ -14,7 +14,7 @@
   <!-- robot_description parameter -->
   <param unless="$(arg xacro)" name="robot_description" textfile="$(arg model)" />
 
-  <param if="$(arg xacro)" name="robot_description" command="$(find xacro)/xacro.py '$(arg model)'" />
+  <param if="$(arg xacro)" name="robot_description" command="$(find xacro)/xacro '$(arg model)'" />
 
   <!-- state publisher for the robot -->
   <node if="$(arg stpub)"
